@@ -36,3 +36,4 @@
 
 .article-cover.cover-kateryna{container-type:inline-size}.article-cover.cover-kateryna b{font-size:13cqw;line-height:.88;letter-spacing:-.07em;white-space:nowrap}
 .article-cover.cover-ladder{container-type:inline-size}.article-cover.cover-ladder b{font-size:clamp(48px,20cqw,190px);line-height:.8;letter-spacing:-.07em;white-space:nowrap}
+@media(max-width:600px){.article.article-horses h1{font-size:clamp(34px,10vw,49px)}}
