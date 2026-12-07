@@ -196,6 +196,7 @@
     const article = document.createElement('article');
     article.className = item.kind === 'Інтерв’ю' ? 'article interview-article' : 'article';
     if (item.id === 'article-horses') article.classList.add('article-horses');
+    if (item.id === 'article-yakce') article.classList.add('article-yakce');
     const back = document.createElement('a');
     back.className = 'back-link';
     back.href = '#publications';
